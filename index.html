@@ -1,0 +1,63 @@
+<!DOCTYPE html> <!-- Diz pro navegador que o documento é HTML5 -->
+<html lang="pt-BR"> <!-- Elemento raiz, define idioma da página -->
+
+<head> <!-- cabeçalho da página / aqui vão as características da página -->
+    <meta charset="utf-8" /> <!-- Define a codificação de caracteres (acentos funcionam) -->
+    <title>Exemplo com prompt</title> <!-- Título que aparece na aba do navegador -->
+</head>
+
+<body> <!-- Corpo da página, tudo visível pro usuário -->
+    <header> <!-- Cabeçalho da página -->
+        <h1 id="titulo">Minha Primeira Página</h1> <!-- Título principal da página -->
+        <nav> <!-- Menu de navegação -->
+            <a href="#listas">Listas</a> | <!-- Link interno para seção "listas" -->
+            <a href="#imagem">Imagem</a> | <!-- Link interno para seção "imagem" -->
+            <a href="#formulario">Formulário</a> <!-- Link interno para seção "formulário" -->
+        </nav>
+    </header>
+
+    <main> <!-- Conteúdo principal da página -->
+        <section id="listas"> <!-- Primeira seção: listas -->
+            <h2>Listas</h2> <!-- Título da seção -->
+            <ul> <!-- Lista não ordenada -->
+                <li>Pão</li> <!-- Itens da lista -->
+                <li>Queijo</li>
+                <li>Café</li>
+            </ul>
+
+            <ol> <!-- Lista ordenada -->
+                <li>Acordar</li>
+                <li>Tomar café</li>
+                <li>Estudar HTML</li>
+            </ol>
+        </section>
+
+        <section id="imagem"> <!-- Segunda seção: imagem -->
+            <h2>Imagem</h2>
+            <img src="assets/banner_multiplica-sp.jpg" width="300px" alt="Exemplo de imagem"> <!-- Exibe uma imagem -->
+        </section>
+
+        <section id="formulario"> <!-- Terceira seção: formulário -->
+            <h2>Calculadora de Média</h2>
+            <form id="form-media"> <!-- Formulário com id usado pelo JS -->
+                <label for="nota1">Nota 1:</label><!-- Label para o campo numérico -->
+                <input type="number" id="nota1" required><br><br> <!-- Campo numérico obrigatório -->
+
+                <label for="nota2">Nota 2:</label><!-- Label para o segundo campo numérico -->
+                <input type="number" id="nota2" required><br><br> <!-- Segundo campo numérico obrigatório --> <!-- Quebra de linha dupla para espaçamento -->
+                <button type="submit">Calcular</button> <!-- Botão para enviar o formulário -->
+            </form>
+
+            <h2 id="resultado">Resultado: --</h2> <!-- Onde o resultado da média aparece -->
+        </section>
+    </main>
+
+    <footer> <!-- Rodapé da página -->
+        <p>Feito em HTML + JavaScript</p>
+    </footer>
+
+    <!-- Importa o arquivo JS externo -->
+    <script src="scripts/script.js"></script>
+</body>
+
+</html>
